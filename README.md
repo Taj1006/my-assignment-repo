@@ -38,6 +38,9 @@ curl http://localhost:8080
 docker compose down
 ```
 
+![Load Balancer Server 1](docs/screenshots/loadbalancer-server1.png)
+![Load Balancer Server 2](docs/screenshots/loadbalancer-server2.png)
+
 ## ผลการทดสอบการทำงาน
 
 ### ภาพแสดงสถานะระบบตอนปกติ (Online)
